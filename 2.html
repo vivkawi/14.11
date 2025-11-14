@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zadanie2</title>
+</head>
+
+<body>
+    <style>
+        .body {
+            height: 100vh;
+            overflow-y: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        .outer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            width: 100%;
+        }
+
+        .inner {
+            height: 100px;
+            width: 200px;
+            border: 2px solid black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+
+    <body>
+
+        <h2>It's me</h2>
+        <br>
+        <h3>Ask me a question</h3>
+
+        <input placeholder="write a question">
+        <button type="button" id="ran">check</button>
+
+        <div class="outer">
+            <div id="1" class="inner">
+                <span>Prawdopodobnie że tak będzie:</span>
+                <h2></h2>
+            </div>
+        </div>
+
+        <script src="2.js"></script>
+
+    </body>
+
+</html>
